@@ -12,7 +12,7 @@ ridge, PCA regression, random forest) improves most reliably on the benchmark, o
 data/raw/          original files, unchanged (World Bank inflation + commodity workbooks, FRED US CPI, country groups)
 data/processed/    tables created by notebook 02
 data/README.md     sources, variable definitions, exclusions, limitations
-notebooks/         01_get_data -> 02_clean_data -> 03_model -> 04_figures (run in this order)
+notebooks/         01_get_data -> 02_clean_data -> 03_model -> 04_figures -> 05_extensions (run in this order)
 results/tables/    every number in the paper (CSV)
 results/figures/   every figure of the paper (PNG and PDF)
 paper/             the SIAM-style paper
@@ -23,10 +23,10 @@ paper/             the SIAM-style paper
 ```bash
 pip install -r requirements.txt
 cd notebooks
-jupyter nbconvert --to notebook --execute --inplace 01_get_data.ipynb 02_clean_data.ipynb 03_model.ipynb 04_figures.ipynb
+jupyter nbconvert --to notebook --execute --inplace 01_get_data.ipynb 02_clean_data.ipynb 03_model.ipynb 04_figures.ipynb 05_extensions.ipynb
 ```
 
-Each notebook runs top to bottom from a fresh kernel; 03 takes about 5 minutes on two CPU cores. All random processes
+Each notebook runs top to bottom from a fresh kernel; 03 and 05 take about 5 and 7 minutes on two CPU cores. All random processes
 use a fixed seed. Notebook 01 only checks the raw files and, if `REFRESH_FRED = True`, re-downloads the US CPI.
 
 ## Design in one paragraph
@@ -50,8 +50,27 @@ OLS, ridge and PCA regression do not reliably beat the benchmark (gains between 
 Only the random forest with commodities is significantly better than the benchmark (Diebold–Mariano p = 0.010 overall).
 Gains are concentrated in 2020–2024. See `results/tables/` for everything else.
 
+## Extensions (notebook 05)
+
+Three changes are tested after the main results: predicting the *change* in inflation instead of its level,
+re-estimating the models every January on all data available at the time, and gradient boosting (absolute-error loss)
+plus equal-weight forecast averages. Every choice is made on the pre-2009 training years first; the variant with the
+lowest validation error (yearly re-estimated gradient boosting on the change target, with commodities) was named
+before the evaluation years were scored, and all 26 variants are reported (`results/tables/extension_*.csv`).
+
+| MAE, 2010–2024 (gain over benchmark) | All | Advanced | Emerging |
+|---|---|---|---|
+| Benchmark | 2.212 | 1.275 | 2.477 |
+| Main model: random forest, fixed | 2.073 (+6.3%) | 1.086 (+14.8%) | 2.352 (+5.1%) |
+| Selected extension: gradient boosting, change target, yearly re-estimation | **1.996 (+9.8%)** | 1.124 (+11.9%) | **2.242 (+9.5%)** |
+
+The selected extension beats the main model overall (Diebold–Mariano p = 0.005) and in emerging economies
+(p < 0.001), but not in advanced economies (p = 0.18). Yearly re-estimation and gradient boosting help almost
+everywhere; the change target helps in validation but not in the evaluation years. With these changes the gap between
+advanced and emerging economies narrows from 15% vs 5% to 12% vs 9%.
+
 ## Limitations
 
 Commodity prices are global and not adjusted for exchange rates; the emerging group is observed mostly after 2009,
-so many of its countries have no training rows (see the "seen countries only" check); the tuned models are not
-re-estimated as the evaluation years pass.
+so many of its countries have no training rows in the main design (see the "seen countries only" check and the
+yearly re-estimation in notebook 05).
