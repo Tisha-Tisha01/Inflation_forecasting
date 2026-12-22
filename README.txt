@@ -15,7 +15,7 @@ REPOSITORY LAYOUT
 data/raw/          original files, unchanged (World Bank inflation and commodity
                    workbooks, FRED US CPI, country groups)
 data/processed/    tables created by notebook 02
-data/README.md     sources, variable definitions, exclusions, limitations
+data/README.pdf    sources, variable definitions, exclusions, limitations
 notebooks/         01_get_data -> 02_clean_data -> 03_model -> 04_figures ->
                    05_extensions (run in this order)
 results/tables/    every number in the paper (CSV)
