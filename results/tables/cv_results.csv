@@ -18,7 +18,7 @@ inflation_only,pca_regression,{'n_components': 3},2.9934241690716608,8.002290352
 inflation_only,pca_regression,{'n_components': 4},2.5927765285156568,5.097549699424245,True
 inflation_only,pca_regression,{'n_components': 5},2.665347030905454,5.758013785178663,False
 inflation_only,pca_regression,{'n_components': 6},2.671113752041017,5.874913199439728,False
-inflation_only,random_forest,"{'min_samples_leaf': 10, 'max_features': 0.5}",2.4064338728454238,4.148752758518992,False
+inflation_only,random_forest,"{'min_samples_leaf': 10, 'max_features': 0.5}",2.406433872845424,4.148752758518992,False
 inflation_only,random_forest,"{'min_samples_leaf': 10, 'max_features': 1.0}",2.4257154565208614,4.185913810633427,False
 inflation_only,random_forest,"{'min_samples_leaf': 30, 'max_features': 0.5}",2.389847728215822,4.129583136929497,False
 inflation_only,random_forest,"{'min_samples_leaf': 30, 'max_features': 1.0}",2.388947798138426,4.120130424200492,True

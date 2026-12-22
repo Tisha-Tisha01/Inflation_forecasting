@@ -2,7 +2,7 @@ comparison,group,loss,features,model,mean_loss_gain,dm_stat,p_value,months,run
 model vs benchmark,all,abs,inflation_only,ols,-0.020178773819049783,-0.37801431735389507,0.7058754748473322,177,main
 model vs benchmark,all,abs,inflation_only,ridge,-0.024432448916545304,-0.45366958344619623,0.6506255534521321,177,main
 model vs benchmark,all,abs,inflation_only,pca_regression,-0.037705277147727145,-0.6935133940925703,0.48890166356962084,177,main
-model vs benchmark,all,abs,inflation_only,random_forest,0.03797539599277155,0.5409729261309069,0.5892102773488994,177,main
+model vs benchmark,all,abs,inflation_only,random_forest,0.03797539599277154,0.5409729261309069,0.5892102773488994,177,main
 model vs benchmark,all,abs,inflation_plus_commodities,ols,0.032234189124952156,0.5225253324286404,0.6019617175900693,177,main
 model vs benchmark,all,abs,inflation_plus_commodities,ridge,0.030216595687635968,0.4904465966210598,0.6244287916305584,177,main
 model vs benchmark,all,abs,inflation_plus_commodities,pca_regression,0.030936185840565362,0.5260228338227065,0.5995345330710236,177,main
@@ -50,7 +50,7 @@ model vs benchmark,all,sq,inflation_plus_commodities,random_forest,3.50861354845
 model vs benchmark,all,abs,inflation_only,ols,0.03540647818532623,0.5158021748656938,0.6069743138577495,117,eval_2015
 model vs benchmark,all,abs,inflation_only,ridge,0.035405992844526196,0.5157946532764659,0.6069795511981733,117,eval_2015
 model vs benchmark,all,abs,inflation_only,pca_regression,0.03540647818532355,0.5158021748656525,0.6069743138577781,117,eval_2015
-model vs benchmark,all,abs,inflation_only,random_forest,0.1771591117477608,2.014869945019966,0.04623083882662238,117,eval_2015
+model vs benchmark,all,abs,inflation_only,random_forest,0.1771591117477608,2.0148699450199663,0.04623083882662238,117,eval_2015
 model vs benchmark,all,abs,inflation_plus_commodities,ols,0.11115645192747817,1.2808449253210004,0.2028030573634061,117,eval_2015
 model vs benchmark,all,abs,inflation_plus_commodities,ridge,0.11115610538605153,1.2808414408199433,0.20280427732977047,117,eval_2015
 model vs benchmark,all,abs,inflation_plus_commodities,pca_regression,0.08349065904260555,0.9985265861068888,0.3201024669935566,117,eval_2015
@@ -66,15 +66,15 @@ model vs benchmark,all,sq,inflation_plus_commodities,random_forest,2.90696564480
 model vs benchmark,all,abs,inflation_only,ols,-0.013729547715603202,-0.2796772731816931,0.7800535266959849,177,sample_1972
 model vs benchmark,all,abs,inflation_only,ridge,-0.01373042638729006,-0.2796945029785676,0.7800403282001049,177,sample_1972
 model vs benchmark,all,abs,inflation_only,pca_regression,-0.035968761446942506,-0.7104609766258866,0.47835867881212435,177,sample_1972
-model vs benchmark,all,abs,inflation_only,random_forest,0.043160241507890974,0.703736082550109,0.48252713311621753,177,sample_1972
+model vs benchmark,all,abs,inflation_only,random_forest,0.04316024150789099,0.7037360825501092,0.4825271331162173,177,sample_1972
 model vs benchmark,all,abs,inflation_plus_commodities,ols,0.07614290811527819,1.4029046604364994,0.16240688257384317,177,sample_1972
 model vs benchmark,all,abs,inflation_plus_commodities,ridge,0.07524936145672764,1.3874450484454275,0.16706036249362866,177,sample_1972
 model vs benchmark,all,abs,inflation_plus_commodities,pca_regression,0.06285158938726702,1.195716019736016,0.2334159177213837,177,sample_1972
-model vs benchmark,all,abs,inflation_plus_commodities,random_forest,0.13114935424188348,2.53940703400944,0.011969732472924655,177,sample_1972
+model vs benchmark,all,abs,inflation_plus_commodities,random_forest,0.13114935424188345,2.5394070340094395,0.011969732472924655,177,sample_1972
 model vs benchmark,all,sq,inflation_only,ols,1.5142866426628463,4.132455204036709,5.542810266145892e-05,177,sample_1972
 model vs benchmark,all,sq,inflation_only,ridge,1.514283754326895,4.132444369028695,5.543048411671414e-05,177,sample_1972
 model vs benchmark,all,sq,inflation_only,pca_regression,1.3698399494201396,3.7639721907512893,0.00022766937550744437,177,sample_1972
-model vs benchmark,all,sq,inflation_only,random_forest,2.4575677516675074,4.058417646665371,7.419805772168608e-05,177,sample_1972
+model vs benchmark,all,sq,inflation_only,random_forest,2.457567751667507,4.0584176466653705,7.419805772168608e-05,177,sample_1972
 model vs benchmark,all,sq,inflation_plus_commodities,ols,2.00487771259411,4.076596596678309,6.90951769823922e-05,177,sample_1972
 model vs benchmark,all,sq,inflation_plus_commodities,ridge,2.0006717593024126,4.075402404811856,6.94198449791017e-05,177,sample_1972
 model vs benchmark,all,sq,inflation_plus_commodities,pca_regression,1.8684316616336154,3.992685100319938,9.581536761871234e-05,177,sample_1972
@@ -86,7 +86,7 @@ model vs benchmark,all,abs,inflation_only,random_forest,0.05670735472964298,0.70
 model vs benchmark,all,abs,inflation_plus_commodities,ols,0.05167417794362724,0.733047635124756,0.4645045972690429,177,seen_countries_only
 model vs benchmark,all,abs,inflation_plus_commodities,ridge,0.04989839746896429,0.7085255175635146,0.47955634349066933,177,seen_countries_only
 model vs benchmark,all,abs,inflation_plus_commodities,pca_regression,0.04930966325417494,0.73354408542778,0.46420263720771215,177,seen_countries_only
-model vs benchmark,all,abs,inflation_plus_commodities,random_forest,0.1578155984473413,2.4543315621311086,0.015087704706760574,177,seen_countries_only
+model vs benchmark,all,abs,inflation_plus_commodities,random_forest,0.15781559844734133,2.454331562131109,0.015087704706760574,177,seen_countries_only
 model vs benchmark,all,sq,inflation_only,ols,1.570357533036064,2.4287253257136068,0.01615799693552389,177,seen_countries_only
 model vs benchmark,all,sq,inflation_only,ridge,1.5524055729518829,2.3895973613942854,0.017923597255378843,177,seen_countries_only
 model vs benchmark,all,sq,inflation_only,pca_regression,1.456846059470635,2.236012971252812,0.026607484629643574,177,seen_countries_only
